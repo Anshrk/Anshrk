@@ -96,13 +96,13 @@
 
 ### 🗣 Recent Activity
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Sunday, December 13th, 2026, 12:40:08 PM (Indian Standard Time)
+Last Updated: Monday, December 14th, 2026, 8:21:43 AM (Indian Standard Time)
 <!--RECENT_ACTIVITY:last_update_end-->
 <!--RECENT_ACTIVITY:start-->
-1. ![people] Became collaborator on [shreyaravi0/samsungmusic](https://github.com/shreyaravi0/samsungmusic)
-2. ![star] Starred [shreyaravi0/dfsbfs](https://github.com/shreyaravi0/dfsbfs)
-3. ![issueOpened] Opened issue [#35](https://github.com/acmrvce/TechTankRVCE/issues/35) in [acmrvce/TechTankRVCE](https://github.com/acmrvce/TechTankRVCE)
-4. ![repoCreated] Created new repository [Anshrk/SAHA](https://github.com/Anshrk/SAHA)
+1. ![release] Released [v0.2.0](https://github.com/Anshrk/Mildly-Interesting-Notch/releases/tag/v0.2.0) in [Anshrk/Mildly-Interesting-Notch](https://github.com/Anshrk/Mildly-Interesting-Notch)
+2. ![release] Released [v0.1.0](https://github.com/Anshrk/Mildly-Interesting-Notch/releases/tag/v0.1.0) in [Anshrk/Mildly-Interesting-Notch](https://github.com/Anshrk/Mildly-Interesting-Notch)
+3. ![fork] Forked [Anshrk/Mildly-Interesting-Notch](https://github.com/Anshrk/Mildly-Interesting-Notch) from [Pratyush038/boring-notch-but-better](https://github.com/Pratyush038/boring-notch-but-better)
+4. ![star] Starred [Pratyush038/boring-notch-but-better](https://github.com/Pratyush038/boring-notch-but-better)
 5. ![star] Starred [Anshrk/math_el](https://github.com/Anshrk/math_el)
 6. ![star] Starred [AnanthMAthreya/2nd-year-resources-2022-scheme-rvce](https://github.com/AnanthMAthreya/2nd-year-resources-2022-scheme-rvce)
 7. ![people] Became collaborator on [Anshrk/fork-gen](https://github.com/Anshrk/fork-gen)
