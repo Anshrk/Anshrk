@@ -96,17 +96,17 @@
 
 ### 🗣 Recent Activity
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Monday, December 14th, 2026, 8:21:43 AM (Indian Standard Time)
+Last Updated: Tuesday, December 15th, 2026, 5:20:06 AM (Indian Standard Time)
 <!--RECENT_ACTIVITY:last_update_end-->
 <!--RECENT_ACTIVITY:start-->
-1. ![release] Released [v0.2.0](https://github.com/Anshrk/Mildly-Interesting-Notch/releases/tag/v0.2.0) in [Anshrk/Mildly-Interesting-Notch](https://github.com/Anshrk/Mildly-Interesting-Notch)
-2. ![release] Released [v0.1.0](https://github.com/Anshrk/Mildly-Interesting-Notch/releases/tag/v0.1.0) in [Anshrk/Mildly-Interesting-Notch](https://github.com/Anshrk/Mildly-Interesting-Notch)
-3. ![fork] Forked [Anshrk/Mildly-Interesting-Notch](https://github.com/Anshrk/Mildly-Interesting-Notch) from [Pratyush038/boring-notch-but-better](https://github.com/Pratyush038/boring-notch-but-better)
-4. ![star] Starred [Pratyush038/boring-notch-but-better](https://github.com/Pratyush038/boring-notch-but-better)
-5. ![star] Starred [Anshrk/math_el](https://github.com/Anshrk/math_el)
-6. ![star] Starred [AnanthMAthreya/2nd-year-resources-2022-scheme-rvce](https://github.com/AnanthMAthreya/2nd-year-resources-2022-scheme-rvce)
-7. ![people] Became collaborator on [Anshrk/fork-gen](https://github.com/Anshrk/fork-gen)
-8. ![people] Became collaborator on [Anshrk/fork-gen](https://github.com/Anshrk/fork-gen)
+1. ![release] Released [v0.3.2](https://github.com/Anshrk/Mildly-Interesting-Notch/releases/tag/v0.3.2) in [Anshrk/Mildly-Interesting-Notch](https://github.com/Anshrk/Mildly-Interesting-Notch)
+2. ![star] Starred [Anshrk/Mildly-Interesting-Notch](https://github.com/Anshrk/Mildly-Interesting-Notch)
+3. ![release] Released [v0.3.1](https://github.com/Anshrk/Mildly-Interesting-Notch/releases/tag/v0.3.1) in [Anshrk/Mildly-Interesting-Notch](https://github.com/Anshrk/Mildly-Interesting-Notch)
+4. ![release] Released [v0.3.0](https://github.com/Anshrk/Mildly-Interesting-Notch/releases/tag/v0.3.0) in [Anshrk/Mildly-Interesting-Notch](https://github.com/Anshrk/Mildly-Interesting-Notch)
+5. ![release] Released [v0.2.0](https://github.com/Anshrk/Mildly-Interesting-Notch/releases/tag/v0.2.0) in [Anshrk/Mildly-Interesting-Notch](https://github.com/Anshrk/Mildly-Interesting-Notch)
+6. ![release] Released [v0.1.0](https://github.com/Anshrk/Mildly-Interesting-Notch/releases/tag/v0.1.0) in [Anshrk/Mildly-Interesting-Notch](https://github.com/Anshrk/Mildly-Interesting-Notch)
+7. ![fork] Forked [Anshrk/Mildly-Interesting-Notch](https://github.com/Anshrk/Mildly-Interesting-Notch) from [undefined](https://github.com/undefined)
+8. ![star] Starred [Pratyush038/boring-notch-but-better](https://github.com/Pratyush038/boring-notch-but-better)
 9. ![people] Became collaborator on [Anshrk/fork-gen](https://github.com/Anshrk/fork-gen)
 10. ![repoCreated] Created new repository [Anshrk/fork-gen](https://github.com/Anshrk/fork-gen)
 <!--RECENT_ACTIVITY:end-->
